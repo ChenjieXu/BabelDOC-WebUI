@@ -5,7 +5,7 @@
 [在本机启动](getting-started.md){ .md-button .md-button--primary }
 [查看源码](https://github.com/ChenjieXu/BabelDOC-WebUI){ .md-button }
 
-这里是 WebUI 0.1.0 的使用手册。上传和翻译在你启动的 WebUI 中进行，文档站不接收文件、密钥或翻译请求。想直接下载桌面应用，请看 [BabelDOC Desktop 手册](https://chenjiexu.github.io/babeldoc-desktop/)。
+这里是 WebUI 0.1.0 的使用手册。上传和翻译在你启动的 WebUI 中进行，文档站不接收文件、密钥或翻译请求。想直接下载桌面应用，请看 [BabelDOC Desktop 手册](https://babeldoc.xiaolaohu.space/)。
 
 ## 先试译一页
 

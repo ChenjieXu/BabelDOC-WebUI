@@ -42,7 +42,7 @@ nav:
   - 翻译与下载: translation.md
   - 数据与隐私: privacy.md
   - 常见问题: troubleshooting.md
-  - 所有项目文档: https://chenjiexu.github.io/docs/
+  - 所有项目文档: https://docs.xiaolaohu.space/
 
 plugins:
   - search:
