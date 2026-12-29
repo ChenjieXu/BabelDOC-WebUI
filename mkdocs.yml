@@ -1,0 +1,62 @@
+site_name: BabelDOC WebUI
+site_description: 在本机启动浏览器工作台，连接翻译模型，生成单语和双语 PDF。
+site_url: https://chenjiexu.github.io/BabelDOC-WebUI/
+repo_url: https://github.com/ChenjieXu/BabelDOC-WebUI
+repo_name: ChenjieXu/BabelDOC-WebUI
+edit_uri: edit/main/docs/
+exclude_docs: |
+  /requirements.txt
+
+theme:
+  name: material
+  language: zh
+  logo: assets/mark.svg
+  favicon: assets/mark.svg
+  font: false
+  palette:
+    - scheme: default
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: 切换到深色模式
+    - scheme: slate
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到浅色模式
+  features:
+    - content.code.copy
+    - navigation.footer
+    - navigation.indexes
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - search.suggest
+
+nav:
+  - 文档首页: index.md
+  - 安装与启动: getting-started.md
+  - 配置模型: configuration.md
+  - 翻译与下载: translation.md
+  - 数据与隐私: privacy.md
+  - 常见问题: troubleshooting.md
+  - 所有项目文档: https://chenjiexu.github.io/docs/
+
+plugins:
+  - search:
+      lang: [zh, en]
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences
+  - tables
+  - toc:
+      permalink: true
+
+extra_css:
+  - stylesheets/extra.css

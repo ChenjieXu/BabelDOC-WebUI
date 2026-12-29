@@ -64,3 +64,6 @@ CLAUDE.md
 .env
 .env.local
 *.local.json
+
+# Generated documentation
+/site/
